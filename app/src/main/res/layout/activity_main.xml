@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F5FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CLUBAPP"
+            android:textColor="#172B4D"
+            android:textSize="30sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GESTIÓN DE CAMPEONATOS DEPORTIVOS"
+            android:textColor="#64748B"
+            android:textSize="12sp"
+            android:layout_marginTop="4dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#D6A23A"
+            android:layout_marginTop="18dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bienvenido, Administrador"
+            android:textColor="#172B4D"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Administra tus equipos y campeonatos desde un solo lugar."
+            android:textColor="#64748B"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MÓDULOS PRINCIPALES"
+            android:textColor="#172B4D"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="14dp"/>
+
+        <Button
+            android:id="@+id/btnEquipos"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="GESTIÓN DE EQUIPOS"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#172B4D"/>
+        <Button
+            android:id="@+id/btnListaEquipos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LISTA DE EQUIPOS"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnCampeonatos"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="CAMPEONATOS"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#24466D"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnListaCampeonatos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LISTA DE CAMPEONATOS"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnJugadores"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="JUGADORES"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#24466D"
+            android:layout_marginTop="12dp"/>
+        <Button
+            android:id="@+id/btnListaJugadores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LISTA DE JUGADORES" />
+
+        <Button
+            android:id="@+id/btnInscripciones"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="INSCRIPCIONES"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#24466D"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnListaInscripciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LISTA DE INSCRIPCIONES" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CLUBAPP | Sistema de Gestión Deportiva"
+            android:textColor="#64748B"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginTop="35dp"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnUsuarios"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="GESTIÓN DE USUARIOS"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#172B4D"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnListaUsuarios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lista de usuarios"
+            android:layout_margin="10dp" />
+
+
+        <Button
+            android:id="@+id/btnPartidos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PARTIDOS" />
+
+        <Button
+            android:id="@+id/btnListaPartidos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LISTA DE PARTIDOS" />
+
+
+    </LinearLayout>
+
+</ScrollView>

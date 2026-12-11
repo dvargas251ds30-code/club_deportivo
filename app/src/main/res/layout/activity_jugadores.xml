@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="REGISTRO DE JUGADORES"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#173B67"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <EditText
+            android:id="@+id/edtNombresJugador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombres del jugador"
+            android:inputType="textCapWords"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/edtApellidosJugador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Apellidos del jugador"
+            android:inputType="textCapWords"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/edtDocumentoJugador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="DNI o documento"
+            android:inputType="number"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/edtNumeroCamiseta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Número de camiseta"
+            android:inputType="number"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/edtPosicionJugador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Posición (Delantero, Defensa, etc.)"
+            android:inputType="textCapWords"
+            android:padding="14dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seleccionar equipo"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#173B67"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinnerEquipos"
+            android:layout_width="match_parent"
+            android:layout_height="55dp" />
+
+        <Button
+            android:id="@+id/btnGuardarJugador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GUARDAR JUGADOR"
+            android:layout_marginTop="24dp" />
+
+        <Button
+            android:id="@+id/btnVerJugadores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VER JUGADORES" />
+
+        <Button
+            android:id="@+id/btnVolverJugadores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VOLVER" />
+
+    </LinearLayout>
+
+</ScrollView>

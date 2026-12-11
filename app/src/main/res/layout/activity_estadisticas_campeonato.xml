@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ESTADÍSTICAS DEL CAMPEONATO"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <TextView
+            android:id="@+id/txtTotalEquipos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total de equipos inscritos: 0"
+            android:textSize="18sp"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/txtTotalPartidos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total de partidos: 0"
+            android:textSize="18sp"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/txtPartidosFinalizados"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Partidos finalizados: 0"
+            android:textSize="18sp"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/txtPartidosPendientes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Partidos pendientes: 0"
+            android:textSize="18sp"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/txtTotalGoles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total de goles anotados: 0"
+            android:textSize="18sp"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/txtEquipoMasGanador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Equipo con más victorias: Sin datos"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btnVolverEstadisticas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VOLVER"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

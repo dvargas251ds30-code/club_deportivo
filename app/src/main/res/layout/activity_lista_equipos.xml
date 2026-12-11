@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="EQUIPOS REGISTRADOS"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#173B67"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <ListView
+        android:id="@+id/listViewEquipos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:dividerHeight="8dp" />
+
+    <Button
+        android:id="@+id/btnVolverListaEquipos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VOLVER" />
+
+</LinearLayout>
